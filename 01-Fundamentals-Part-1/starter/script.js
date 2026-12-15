@@ -332,7 +332,7 @@ if (hasDriversLicense && hasGoodVision && !isTried) {
 }
 */
 
-// L27 The Switch Statement
+// L26 The Switch Statement
 /*
 // syntax: switch()-->Vairaible name or conditon{
 //     ----
@@ -391,3 +391,4 @@ if (hasDriverLicense && hasGoodVision && !isTried) {
 } else {
     console.log("Someone else is driving");
 }
+

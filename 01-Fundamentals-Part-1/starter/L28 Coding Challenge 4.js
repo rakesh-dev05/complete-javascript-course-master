@@ -24,15 +24,16 @@ const bill = 430;
 
 /* Write your code below. Good luck! 🙂 */
 
-const tip = bill >=50 && bill <=300 ? bill*15/100 : bill*20/100 
-console.log(`The bill was ${bill}, the tip was ${tip}, and the total value ${bill+tip}`);
+const tip = bill >= 50 && bill <= 300 ? bill * 15 / 100 : bill * 20 / 100
+console.log(`The bill was ${bill}, the tip was ${tip}, and the total value ${bill + tip}`);
+
 
 // if else version
-
-
-cost bill1 = 430;
-let tip;
-
-if(tip = bill >=50 && bill <=300){
-    console.log('')
+if (300 >= bill >= 50) {
+    tip = bill * 0.15
+    console.log(`The bill was ${bill}, the tip was ${tip}, and the total value ${bill + tip}`);
+} else if (300 > bill < 50) {
+    tip = bill * 0.20
+    console.log(`The bill was ${bill}, the tip was ${tip}, and the total value ${bill + tip}`);
 }
+
