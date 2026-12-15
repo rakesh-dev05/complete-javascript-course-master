@@ -1,2 +1,11 @@
 # Ignore all final folders inside every directory
 **/final/
+
+complete-javascript-course-master.zip
+complete-javascript-course-updates-and-fixes.zip
+theory-lectures-v2.3.pdf
+README.md
+all-coding-challenges.pdf    
+
+# Ignore all pdf files inside every directory
+**/.pdf/
