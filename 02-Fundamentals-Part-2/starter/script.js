@@ -65,3 +65,35 @@ const calcAge2 = function (birthYear) {  // this is callled an anonymous functio
 }
 const age2 = calcAge2(1991);
 console.log(age2);
+
+
+///////////////////////////////////////
+// Arrow Function #lec - 36
+const calcAge3 = birthYear => 2037 - birthYear;
+const age3 = calcAge3(1991);
+console.log(age3);
+
+// # arrow function is a shorter way to write a function expression. It is also called a fat arrow function. It does not have its own 'this' keyword, so it cannot be used as a constructor function.
+
+// # No need to write the return keyword and the curly braces{} if the function has only one line of code. The value of the expression will be returned automatically. implicitly returned value. no need explictly write return keyword.
+
+// # If the function has more than one line of code, then we need to use the curly braces and the return keyword.
+
+
+// more than one line of code
+const yearsUntilRetirement = (birthYear) => {
+    const age = 2037 - birthYear;
+    const retirement = 65 - age;
+    return retirement;
+}
+console.log(yearsUntilRetirement(1991));
+
+// More than one parameter && more than one line of code
+const yearsUntilRetirement1 = (birthYear, firstName) => {
+    const age = 2037 - birthYear;
+    const retirement = 65 - age;
+    // return retirement;
+    return `${firstName} retires in ${retirement} years `;
+}
+console.log(yearsUntilRetirement1(1991, 'Rakesh'));
+console.log(yearsUntilRetirement1(1980, 'Rajan'));
