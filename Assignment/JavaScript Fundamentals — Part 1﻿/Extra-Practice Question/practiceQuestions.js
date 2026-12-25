@@ -44,7 +44,7 @@
 
 // Q8: check if a year is a leap year
 
-// Q9: grade calculator: Take marks in 5 subjects and print grade (A,B,C)
+// Q9: grade calculator: Take marks in 5 subjects and print grade (A,B,CD, F) based on percentage. (A: 90-100, B: 80-89, C: 70-79, D: 60-69, F: <60)
 
 // Q10: ATM Simulation (Withdrwal,balance, check, deposit)
 
