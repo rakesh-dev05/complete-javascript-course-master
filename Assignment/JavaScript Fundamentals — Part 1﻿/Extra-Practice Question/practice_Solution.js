@@ -226,9 +226,86 @@ if (leapYear % 400 === 0) {
 }
 
 
-// Q9: grade calculator: Take marks in 5 subjects and print grade (A,B,C)
-let marks = 95;
+// Q9: grade calculator: Take marks in 5 subjects and print grade (A,B,CD, F) based on percentage. (A: 90-100, B: 80-89, C: 70-79, D: 60-69, F: <60) 
 
+const marks1 = Number(prompt("Enter marks for subject 1 "));
+const marks2 = Number(prompt("Enter marks for subject 2 "));
+const marks3 = Number(prompt("Enter marks for subject 3 "));
+const marks4 = Number(prompt("Enter marks for subject 4 "));
+const marks5 = Number(prompt("Enter marks for subject 5 "));
+let grade;
 
+// log the marks 
+console.log(`Enter marks for subject 1: ${marks1}`);
+console.log(`Enter marks for subject 2: ${marks2}`);
+console.log(`Enter marks for subject 3: ${marks3}`);
+console.log(`Enter marks for subject 4: ${marks4}`);
+console.log(`Enter marks for subject 5: ${marks5}`);
 
+// calculate total marks
+const totalMarks = marks1 + marks2 + marks3 + marks4 + marks5;
+
+// calculate percentage 
+const percentage = totalMarks / 5;
+
+//  garde calculation
+if (percentage >= 90) {
+    grade = "A";
+} else if (percentage >= 80) {
+    grade = "B";
+} else if (percentage >= 70) {
+    grade = "C";
+} else if (percentage >= 60) {
+    grade = "D";
+} else {
+    grade = "F";
+}
+
+//  get the berif summary of the marks and grade
+console.log(`Toatal Marks: ${totalMarks}`);
+console.log(`Percentage: ${percentage}%`);
+console.log(`Grade: ${grade}`);
+
+// Q10: ATM Simulation (Withdrwal,balance, check, deposit) continue prompting the user until they choose to exit & start with initial balance of 1000. 
+let balance = 1000; // Initial balance
+
+let action = prompt(`
+Welcome to the ATM! Please choose an action: 
+1. Check Balance
+2. Deposit
+3. Withdrwal
+4. Exit`);
+
+switch (action) {
+    case '1':
+        console.log(`Your current balance is: ₹${balance}`);
+        break;
+
+    case '2':
+        let despositeAmount = Number(prompt("Enter the amount to deposite:"));
+        if (despositeAmount > 0) {
+            balance += despositeAmount;
+            console.log(`Sucessfully deposited ₹${despositeAmount}. New balance is: ₹${balance}`);
+        } else {
+            console.log('Invalid deposite amount');
+        }
+        break;
+
+    case '3':
+        let withdrawAmount = Number(prompt("Enter the amount to withdraw:"));
+        if (withdrawAmount > 0 && withdrawAmount <= balance) {
+            balance -= withdrawAmount;
+            console.log(`Sucessfully withdraw ₹${withdrawAmount}. Remaining balance is: ₹${balance}`);
+        } else {
+            console.log("Invalid withdrawal amount or insufficient funds");
+        }
+        break;
+
+    case 4:
+        console.log("Thank you for using the ATM. Goodbye!");
+        break;
+
+    default:
+        console.log("Invalid action. Please try again.");
+}
 
