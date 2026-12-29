@@ -97,3 +97,60 @@ const yearsUntilRetirement1 = (birthYear, firstName) => {
 }
 console.log(yearsUntilRetirement1(1991, 'Rakesh'));
 console.log(yearsUntilRetirement1(1980, 'Rajan'));
+
+
+///////////////////////////////////////
+// # Introduction to Arrays  #lec - 40
+const friend1 = 'Michael';
+const friend2 = 'Stevan';
+const friend3 = 'Peter';
+
+const friends = ['Rajan', 'Manisha', 'Komal', 'Parveen']; // Basic way to create an array
+console.log(friends);
+
+
+// another way of creating an array 
+// array can hold values of different data types
+const years = new Array(1991, 1984, 2008, 2026);
+console.log(years);
+
+console.log(friends[0]); // accessing the first element of the array
+console.log(friends[2]); // accessing the third element of the array
+
+console.log(friends.length); // length of the array
+console.log(friends[friends.length - 1]); // accessing the last element of the array    
+
+friends[2] = 'Komal'; // changing the value of the third element of the array
+console.log(friends); // printing the array after changing the value of the third element
+
+//friends = ['Bob','Alice'];  // # we cannot reassign the array to a new array because it is a constant variable. However, we can change the values of the elements of the array.
+
+// # we can store different data types in an array. For example, we can store a string, a number, a boolean, and an object in an array.
+const firstName = 'Rakesh';
+const rakesh = [firstName, 'Kumar', 2037 - 1999, 'Developer', friends];
+console.log(rakesh);
+console.log(rakesh.length);
+
+// # we can access the elements of the array using the index of the element. The index starts from 0. So, the first element has an index of 0, the second element has an index of 1, and so on.
+
+// # primitive data are imutable, which means that they cannot be changed. However,  Non primitive are mutable like objects and arrays are mutable, which means that they can be changed.
+
+// Exercise 
+const calcAge = function (birthYear) { // function expression
+    return 2037 - birthYear;
+}
+
+// # we can store the return value of the function in a variable and then use it later on in the code.
+
+const years1 = [1990, 1967, 2002, 2010, 2018]; // array of birth years
+const age4 = calcAge(years1[0]);
+const age5 = calcAge(years1[1]);
+const age6 = calcAge(years1[years1.length - 1]); // accessing the last element of the array using the length property of the array
+console.log(age4, age5, age6);
+
+const ages = [calcAge(years1[0]), calcAge(years1[1]), calcAge(years1[years1.length - 1])]; // storing the return values of the function in an array
+console.log(ages);
+
+const ages1 = calcAge(years1[0], [1], [3]); // # we can pass multiple arguments to the function, but only the first argument will be used in the function. The rest of the arguments will be ignored.
+
+console.log(ages1); // # we can pass multiple arguments to the function, but only the first argument will be used in the function. The rest of the arguments will be ignored.
